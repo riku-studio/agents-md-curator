@@ -1,0 +1,7 @@
+interface:
+  display_name: "AGENTS.md Curator"
+  short_description: "Bootstrap, capture, and prune lean agent instruction files"
+  default_prompt: "Use $agents-md-curator to set up AGENTS.md for this repository."
+
+policy:
+  allow_implicit_invocation: true
